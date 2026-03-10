@@ -43,7 +43,8 @@ body {
     position: fixed;
     top: 0;
     left: 0;
-    z-index: 100;
+    z-index: 200;
+    /* Increased to appear over overlay (199) */
     backdrop-filter: blur(16px);
     transition: transform 0.3s cubic-bezier(0.4, 0, 0.2, 1), box-shadow 0.28s;
 }

@@ -44,7 +44,8 @@ body {
     display: flex;
     flex-direction: column;
     padding-top: 10px;
-    z-index: 50;
+    z-index: 200;
+    /* Increased to appear over overlay (199) */
     transition: transform 0.3s cubic-bezier(0.4, 0, 0.2, 1), box-shadow 0.28s;
 }
 
